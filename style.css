@@ -1,0 +1,121 @@
+/* Navbar container */
+nav {
+    display: flexbox;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fec9ea;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+nav .logo {
+    color: #991414;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Nav links container */
+nav .nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual links */
+nav .nav-links a {
+    color: #991414;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 10px;
+    transition: background 0.3s;
+}
+
+/* Hover effect */
+nav .nav-links a:hover {
+    background-color: #c88098;
+    border-radius: 5px;
+}
+
+body {
+    background-color: lavenderblush;
+}
+
+div {
+    background-image: url("https://www.google.com/search?q=cute+cat+jpeg&sca_esv=50ae17e33ffbd3d5&udm=2&biw=852&bih=357&sxsrf=AE3TifMsfmp1DF4FcGWXgm8AxCGSK-Vznw%3A1756898863994&ei=Lya4aLaqPMzk1e8PpeTkuQE&ved=0ahUKEwj2_calvryPAxVMcvUHHSUyORcQ4dUDCBE&uact=5&oq=cute+cat+jpeg&gs_lp=Egtnd3Mtd2l6LWltZyINY3V0ZSBjYXQganBlZzIHEAAYgAQYCjIHEAAYgAQYCkjeD1DAA1iADXACeACQAQCYAUegAZ4DqgEBNrgBA8gBAPgBAZgCBqACqQLCAgwQABiABBiKBRhDGArCAggQABgHGB4YCsICChAAGAgYBxgeGAqYAwCIBgGSBwE2oAewB7IHATS4B6ICwgcFMC40LjLIBw0&sclient=gws-wiz-img#vhid=6aYFzS37hXxF7M&vssid=mosaic");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+img {
+    border: 3px solid black;
+}
+
+h1 {
+    color: #991414;
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+p {
+    color: #c88098;
+    font-size: 1em;
+}
+
+h2 {
+    color: #991414;
+    font-size: 2em;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 40px;
+}
+
+ul li {
+    color: #b30b24;
+    margin: 8px 0;
+}
+
+form {
+    background: #fcc2de;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.138);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: #fec9ea;
+    color: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    width: 20%;
+}
+
+input[type="submit"]:hover {
+    background-color: #b30b24;
+}
