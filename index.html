@@ -1,60 +1,76 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My First Page</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Fundamentals</title>
+    <style>
+       .grid {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas: 
+        "sidebar header"
+        "sidebar content"
+        "footer footer"
+        ;
+       }
 
-    <!--Navigation Bar-->
-    <nav>
-      <a href="#" class="logo">Dynneal</a>
-      <div class="nav-links">
-        <a href="#intro">About</a>
-        <a href="#hobbies">Hobbies</a>
-        <a href="#sites">Favorites</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
+       .header {
+        grid-area: header;
+       }
 
+       .footer {
+        grid-area: footer;
+        background-color: aqua;
+        text-align: center;
+        padding: 20px;
+       }
 
-<!--Content-->
-    <h1>Hi, I am Dynneal!</h1>
+       .content {
+        grid-area: content;
+       }
 
-    <p>Dynneal's the name, and yep—Antonio is the surname (thanks to the letter A for always putting me first on the list). I'm currently in BSIT - 1A, and while I admit I'm struggling a bit with learning this language, I'm actually having fun figuring it out step by step!</p>
+       .sidebar {
+        grid-area: sidebar;
+        display: flex;
+        flex-direction: column;
+       }
 
-    <img src="https://i.pinimg.com/1200x/2d/d8/b1/2dd8b1ab1b057de1d8acbe28d9afe1a4.jpg" alt="me" width="300" >
-
-    <h2>My Hobbies</h2>
-    <ul>
-      <li>Reading</li>
-      <li>Playing Video Games</li>
-      <li>Listen to Music</li>
-    </ul>
-
-    <h2>My favorite sites</h2>
-    <ul>
-      <li><a href="https://www.facebook.com/">Facebook</a></li>
-      <li><a href="https://open.spotify.com/">Spotify</a></li>
-      <li><a href="https://www.roblox.com/">Roblox</a></li>
-    </ul>
-
-    <h2>Contact Me</h2>
-    <form>
-      <label for="name">Your Name:</label><br>
-      <input type="text" id="name" name="name"><br><br>
-
-      <label for="email">Your Email:</label><br>
-      <input type="email" id="email" name="email"><br><br>
-
-      <label for="message">Your Message:</label><br>
-      <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
-
-      <input type="submit" value="Send">
-    </form>
+       .nav {
+        display: flex;
+        justify-content: space-between;
+       }
 
 
-
-  </body>
-
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="header">
+            <div class="nav">
+                <div class="logo">LOGO</div>
+                <nav class="menu">
+                    <a href="">HOME</a>
+                    <a href="">ABOUT</a>
+                    <a href="">CONTACT</a>
+                </nav>
+            </div>
+        </div>
+        <div class="content">
+          <h1>THIS IS THE TITLE</h1>
+            <h3>THIS IS THE SUBTITLE</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia, omnis odit iure necessitatibus animi atque facere, doloremque adipisci asperiores a ratione excepturi fuga temporibus! Corporis tenetur sed dolorum ex unde?</p>  
+        </div>
+        <div class="sidebar">
+            <a href="">PROFILE</a>
+            <a href="">TRENDING</a>
+            <a href="">PHOTOS</a>
+            <a href="">VIDEOS</a>
+        </div>
+        <div class="footer">This is developed by me.</div>
+    </div>
+</body>
 </html>
+
+
